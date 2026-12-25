@@ -1,0 +1,45 @@
+{
+  "project": "IF2116-ML-Project-B01",
+  "group": "B13 / Kelompok 9",
+  "random_state": 42,
+  "task": "unsupervised clustering (bukan prediksi gempa)",
+  "data": {
+    "source": "USGS ComCat, 2010-01-01 s.d. 2025-12-31, M>=4.0, lat -11..6, lon 95..141",
+    "processed": "data/processed/gempa_indonesia_bersih.csv",
+    "notebook_copy": "notebooks/gempa_indonesia_bersih.csv",
+    "sha256": "06cb9115630dbcbf56b828bbbdf798b30be0bcb863606770aa216dbcaeb3bbf9",
+    "n_rows": 25057,
+    "columns": ["time", "latitude", "longitude", "depth", "mag", "magType", "place"]
+  },
+  "splits": {
+    "type": "kronologis",
+    "train": {"years": "2010-2017", "n": 11619},
+    "test": {"years": "2018-2025", "n": 13438},
+    "expanding_window_folds": [2013, 2014, 2015, 2016, 2017]
+  },
+  "final_model": {
+    "model": "K-Means",
+    "representation": "hiposenter 3D (km)",
+    "alpha": 1,
+    "k": 7,
+    "n_init": 10,
+    "random_state": 42
+  },
+  "selection_rules": {
+    "M6": {
+      "ari_min": 0.90,
+      "noise_max_pct": 20,
+      "largest_cluster_max_pct": 50,
+      "n_cluster_range": [4, 15],
+      "objective": "silhouette validasi tertinggi"
+    },
+    "M2": {
+      "n_cluster_range": [4, 30],
+      "noise_max_pct": 20,
+      "largest_cluster_max_pct": 50,
+      "objective": "silhouette validasi tertinggi"
+    }
+  },
+  "metrics": ["silhouette", "davies_bouldin", "calinski_harabasz", "adjusted_rand_score", "normalized_mutual_info_score", "noise_pct", "largest_cluster_pct"],
+  "uncertain_definition": "silhouette per titik < 0.1"
+}

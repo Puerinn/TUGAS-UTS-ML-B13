@@ -1,0 +1,21 @@
+skenario,n,model,sil_uji,n_cluster,noise
+Semua data,25057,Terbaik M1: K-Means k=5,0.4171171061517468,5,0.0
+Semua data,25057,K-Means (tuned),0.4335664163360366,14,0.0
+Semua data,25057,GMM (tuned),0.3041475466684224,5,0.0
+Semua data,25057,Agglomerative Ward (baru),0.4083525032610775,7,0.0
+Semua data,25057,DBSCAN (tuned),0.14132993119579618,11,10.760529840750111
+Tanpa gempa susulan,11149,Terbaik M1: K-Means k=5,0.3745209290657182,5,0.0
+Tanpa gempa susulan,11149,K-Means (tuned),0.3556716763526846,14,0.0
+Tanpa gempa susulan,11149,GMM (tuned),0.26401321581247705,5,0.0
+Tanpa gempa susulan,11149,Agglomerative Ward (baru),0.3111943916765541,7,0.0
+Tanpa gempa susulan,11149,DBSCAN (tuned),0.31836666935243474,3,43.61777150916784
+Tanpa kedalaman 10/35 km,18451,Terbaik M1: K-Means k=5,0.41276995535426686,5,0.0
+Tanpa kedalaman 10/35 km,18451,K-Means (tuned),0.3741272044563701,14,0.0
+Tanpa kedalaman 10/35 km,18451,GMM (tuned),0.36681034386052663,5,0.0
+Tanpa kedalaman 10/35 km,18451,Agglomerative Ward (baru),0.3594692133832208,7,0.0
+Tanpa kedalaman 10/35 km,18451,DBSCAN (tuned),0.23879138190337007,4,13.578610098331675
+M >= 4.5,11519,Terbaik M1: K-Means k=5,0.4092171433977937,5,0.0
+M >= 4.5,11519,K-Means (tuned),0.4371530321744981,14,0.0
+M >= 4.5,11519,GMM (tuned),0.2957190091372667,5,0.0
+M >= 4.5,11519,Agglomerative Ward (baru),0.3986550464226242,7,0.0
+M >= 4.5,11519,DBSCAN (tuned),0.4056338012988748,10,32.74682306940371

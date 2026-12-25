@@ -1,0 +1,18 @@
+,skor,keputusan,set
+longitude,0.019456188800491207,dipertahankan,asli
+latitude,0.034752702531630084,dipertahankan,asli
+month,0.043504832594085906,dipertahankan,asli
+hour,0.046929481149017536,dipertahankan,asli
+mag,0.0814405969118386,skor di atas rata-rata,asli
+depth,0.09256720741958298,skor di atas rata-rata,asli
+x_km,0.03221049398718351,dipertahankan,rekayasa
+y_km,0.05172272988949449,redundan dengan x_km,rekayasa
+z_km,0.09405891485477563,dipertahankan,rekayasa
+month_cos,0.09548936430644259,dipertahankan,rekayasa
+hour_cos,0.10508635713808527,dipertahankan,rekayasa
+hour_sin,0.10536530037437858,dipertahankan,rekayasa
+month_sin,0.11131017837347378,dipertahankan,rekayasa
+log_density,0.17476513848192513,skor di atas rata-rata,rekayasa
+log_depth,0.18881197097817629,skor di atas rata-rata,rekayasa
+log_dt,0.20447179760631884,skor di atas rata-rata,rekayasa
+mag,0.2824585323593522,skor di atas rata-rata,rekayasa

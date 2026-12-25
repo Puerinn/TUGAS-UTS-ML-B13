@@ -1,0 +1,9 @@
+{
+  "model": "K-Means",
+  "alpha": 1,
+  "k": 7,
+  "n_init": 10,
+  "random_state": 42,
+  "representasi": "hiposenter 3D (km)",
+  "data_latih": "2010-2017"
+}

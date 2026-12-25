@@ -1,0 +1,12 @@
+# Environment (dari Milestone 7, Python 3.12.3)
+numpy==2.5.4
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+
+# Opsional (perbandingan UMAP pada Milestone 1; dilewati bila tidak terpasang)
+umap-learn>=0.5
+
+# Jupyter untuk menjalankan notebook
+jupyter

@@ -1,0 +1,26 @@
+{
+  "project": "IF2116-ML-Project-B01",
+  "group": "B13 / Kelompok 9",
+  "model": "K-Means",
+  "alpha": 1,
+  "k": 7,
+  "n_init": 10,
+  "random_state": 42,
+  "representasi": "hiposenter 3D (km)",
+  "data_latih": "2010-2017",
+  "data_uji": "2018-2025",
+  "data_file": "data/processed/gempa_indonesia_bersih.csv",
+  "data_sha256": "06cb9115630dbcbf56b828bbbdf798b30be0bcb863606770aa216dbcaeb3bbf9",
+  "evaluasi": {
+    "silhouette_validasi": 0.573,
+    "silhouette_validasi_std": 0.021,
+    "ari_stabilitas": 0.994,
+    "ari_stabilitas_std": 0.003,
+    "silhouette_latih": 0.560,
+    "silhouette_uji": 0.555,
+    "meragukan_latih_pct": 2.9,
+    "meragukan_uji_pct": 3.4,
+    "nmi_batas_subduksi": 0.673
+  },
+  "catatan": "Bukan model prediktif; unsupervised clustering. Urutan nomor cluster diurutkan dari barat ke timur. k=5 dan k=6 lebih stabil antarperiode (ARI 0,993) bila dilatih ulang pada data uji."
+}
