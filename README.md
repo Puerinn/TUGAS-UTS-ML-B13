@@ -74,5 +74,4 @@ Seed acak tetap (`SEED = 42`). Notebook menyimpan tabel hasil lengkap ke `hasil_
 
 ## Tautan
 
-- Notebook Colab: https://colab.research.google.com/drive/16rj53lMoBts1kc1uAMWQ2OqYLpKZWi9e?usp=sharing
 - Repositori: https://github.com/Puerinn/TUGAS-UTS-ML-B13
